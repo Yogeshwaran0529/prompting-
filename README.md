@@ -1,7 +1,6 @@
 # prompting
 
-https://chatgpt.com/share/6b0648d5-595c-83e8-8642-2ad8e4b6da42
-
+https://chatgpt.com/c/6ac46a2a-e1f8-83ee-9aaf-8d83db44d91d?src=history_search
 I want you to teach me like a patient technical mentor, not like a documentation generator.
 
 ### How I learn best
